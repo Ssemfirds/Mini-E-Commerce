@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #F3EFE4;
+  color: #1B4332;
+}
+h1, h2, h3, .harga {
+  font-family: "Barlow Condensed", Arial, sans-serif;
+}
+a {
+  color: #1B4332;
+  font-weight: bold;
+  text-decoration: none;
+}
+.wadah {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.navbar, .footer {
+  background: white;
+}
+.navbar .wadah {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+.navbar img {
+  height: 40px;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+}
+.menu a, .tombol, .label {
+  padding: 8px 18px;
+  border-radius: 30px;
+}
+.menu .aktif {
+  background: #1B4332;
+  color: white;
+}
+.hero {
+  background: #1B4332;
+  border-bottom: 8px solid #B7EA1F;
+}
+.hero .wadah {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 120px 24px;
+}
+.hero .wadah div {
+  width: 50%;
+}
+.hero img {
+      clip-path: polygon(12% 0, 100% 0, 88% 100%, 0 100%)
+}
+.hero h1 {
+  color: white;
+  font-size: 64px;
+  text-transform: uppercase;
+}
+.hero p {
+  color: white;
+  margin: 16px 0 32px;
+}
+.label, .tombol, .harga {
+  display: inline-block;
+  background: #B7EA1F;
+}
+.judul-halaman {
+  padding: 40px 0 24px;
+}
+.cari {
+  width: 100%;
+  padding: 12px 24px;
+  margin-bottom: 24px;
+  border: 1px solid #D9DBCF;
+  border-radius: 30px;
+}
+.banner-produk, .grid-produk {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.banner-produk img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.kartu {
+  border: 1px solid #1B4332;
+  background: white;
+  border-radius: 12px;
+}
+.kartu img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+}
+.kartu-isi {
+  padding: 24px;
+}
+.kartu p {
+  margin: 8px 0 16px;
+}
+.kategori {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 12px;
+  border: 1px solid #1B4332;
+  border-radius: 30px;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+.harga {
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 24px;
+}
+.footer {
+  padding: 32px 0;
+}
+
+@media (max-width: 600px) {
+  .wadah {
+    padding: 0 16px;
+  }
+  .navbar .wadah {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+  .menu {
+    justify-content: center;
+    gap: 8px;
+  }
+  .menu a {
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+  .hero .wadah {
+    flex-direction: column;
+    text-align: center;
+    padding: 48px 16px;
+    gap: 32px;
+  }
+  .hero .wadah div {
+    width: 100%; 
+  }
+  .hero h1 {
+    font-size: 38px;
+  }
+  .banner-produk, .grid-produk {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
